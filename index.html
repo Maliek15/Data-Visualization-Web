@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Temperature Forecast</title>
+
+    <script src="https://nam12.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fnpm%2Fchart.js&data=05%7C02%7Crobinson31%40colum.edu%7Cba6daa0a566243ba307308df3e13b79c%7C243ef28877994efcaff5fde4e3f1c98d%7C0%7C0%7C639297926680041991%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C60000%7C%7C%7C&sdata=Cwpa3reRqkLayV%2BrxQnYs9OAoTsaae4kt0IU6STR5NQ%3D&reserved=0"></script>
+
+    <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+    <main class="forecast-app">
+
+    <h1 id="forecastTitle">Temperature Forecast (Seattle)</h1>
+
+    <!-- City Dropdown Menu -->
+    <div class="city-selection">
+        <label for="city">Select a City:</label>
+
+        <select id="city" name="city">
+            <option value="Seattle">Seattle, Washington</option>
+            <option value="Denver">Denver, Colorado</option>
+            <option value="Atlanta">Atlanta, Georgia</option>
+            <option value="Boston">Boston, Massachusetts</option>
+            <option value="Phoenix">Phoenix, Arizona</option>
+        </select>
+    </div>
+
+    <!-- Temperature Color Guide -->
+    <div class="temperature-guide">
+        <p><strong>Temperature Color Guide:</strong></p>
+
+        <ul>
+            <li>Light pink for cooler temperatures (50°F and below).</li>
+            <li>Medium pink for moderate temperatures (51°F to 75°F).</li>
+            <li>Dark pink for hot temperatures (above 75°F).</li>
+        </ul>
+    </div>
+
+    <!-- Weather Chart -->
+    <div class="chart-container">
+        <canvas id="weatherChart" aria-label="Chart of hourly temperatures" role="img"></canvas>
+    </div>
+
+    <p id="status" role="status" aria-live="polite">Loading forecast…</p>
+
+    <!-- Credits -->
+    <h2>Credits</h2>
+
+    <p>This weather forecast visualization was created by Dwayne Hendricks.</p>
+
+    <p>
+        The JavaScript was generated with the assistance of ChatGPT,
+        an AI language model developed by OpenAI, in 2026.
+    </p>
+
+    </main>
+    <script src="script.js"></script>
+
+</body>
+</html>

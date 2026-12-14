@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    padding: 24px 12px;
+    background: #eaf0f6;
+    color: #17243b;
+    font: 16px Arial, sans-serif;
+}
+
+.forecast-app {
+    max-width: 820px;
+    margin: 0 auto;
+    padding: 32px;
+    border: 1px solid #d6e0ea;
+    border-radius: 16px;
+    background: #fff;
+}
+
+#forecastTitle { text-align: center; }
+
+.city-selection {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 12px;
+    margin: 24px 0;
+}
+
+.city-selection label { font-weight: 700; }
+
+select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #b9c7d5;
+    font: inherit;
+}
+
+.temperature-guide {
+    padding: 16px;
+    background: #f2f6fb;
+}
+
+.chart-container {
+    height: 360px;
+    padding: 12px;
+    border: 1px solid #dce5ef;
+}
+
+#status { color: #52657b; text-align: center; }
